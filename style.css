@@ -1,0 +1,50 @@
+header{
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+footer{
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+    display: block;
+    clear: both;
+}
+nav{
+    background-color: lightgreen;
+    padding: 10px;
+    text-align:;
+}
+nav li{
+    display: inline;
+    margin-right: 10px;
+}
+p#p1{
+    color: red;
+    font-size: 20px;
+    font-style: italic;
+    float: left;
+    width: 33.33%;
+}
+main{
+    background-color: lightyellow;
+    padding: 20px;
+    text-align: justify;
+}
+main p{
+    margin-bottom: 95px;
+    width: 33.33%;
+    float: left;
+    padding: 10px;
+}
+*{
+    box-sizing: border-box;
+}
+.pan1{
+    border: 20px;
+}
+span{
+    padding: 200px;
+    height: 100px;
+    width: 100px;
+}
